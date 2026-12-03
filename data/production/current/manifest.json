@@ -23,36 +23,36 @@
   },
   "source": {
     "file": "Fleet-data-all-vehicle-years.zip",
-    "member": "Fleet-31Oct2026.csv",
-    "snapshot_month": "2026-10"
+    "member": "Fleet-30Nov2026.csv",
+    "snapshot_month": "2026-11"
   },
-  "generated_at_utc": "2026-11-03T12:52:42.185961+00:00",
+  "generated_at_utc": "2026-12-03T05:11:56.923276+00:00",
   "quality": {
-    "before_start_month_rows": 383174,
-    "comparable_import_age_rows": 1032616,
-    "comparable_vehicle_year_rows": 2685192,
-    "current_fleet_age_rows": 3519754,
+    "before_start_month_rows": 380186,
+    "comparable_import_age_rows": 1036718,
+    "comparable_vehicle_year_rows": 2697570,
+    "current_fleet_age_rows": 3524971,
     "excluded_current_fleet_age_future_vehicle_year_rows": 0,
     "excluded_current_fleet_age_implausible_vehicle_year_rows": 1,
     "excluded_current_fleet_age_missing_or_invalid_vehicle_year_rows": 0,
     "excluded_import_age_implausible_rows": 33,
-    "excluded_import_age_legacy_vehicle_year_rows": 440988,
+    "excluded_import_age_legacy_vehicle_year_rows": 436883,
     "excluded_import_age_missing_rows": 0,
     "excluded_import_age_negative_rows": 9,
-    "included_rows": 3136575,
+    "included_rows": 3144780,
     "invalid_registration_month_rows": 6,
-    "legacy_vehicle_year_rows": 451383,
+    "legacy_vehicle_year_rows": 447210,
     "malformed_rows": 0,
-    "mapped_brand_rows": 3134803,
+    "mapped_brand_rows": 3142973,
     "missing_vehicle_year_rows": 0,
-    "non_passenger_rows": 2407235,
-    "passenger_rows": 3519755,
-    "source_rows": 5926990,
-    "unmapped_brand_rows": 1772,
-    "used_import_rows": 1473646
+    "non_passenger_rows": 2408553,
+    "passenger_rows": 3524972,
+    "source_rows": 5933525,
+    "unmapped_brand_rows": 1807,
+    "used_import_rows": 1473643
   },
   "brand_coverage": {
-    "mapped_share": 0.9994350525652982,
+    "mapped_share": 0.9994253970071039,
     "unmapped_makes": [
       {
         "make": "ABARTH",
@@ -76,7 +76,7 @@
       },
       {
         "make": "ALPINE",
-        "registration_count": 8
+        "registration_count": 9
       },
       {
         "make": "ALVIS",
@@ -96,11 +96,11 @@
       },
       {
         "make": "ARCFOX",
-        "registration_count": 75
+        "registration_count": 109
       },
       {
         "make": "AUBURN",
-        "registration_count": 10
+        "registration_count": 11
       },
       {
         "make": "AUTECH ZAGATO",
@@ -128,7 +128,7 @@
       },
       {
         "make": "BUGATTI",
-        "registration_count": 7
+        "registration_count": 6
       },
       {
         "make": "CAN-AM",
@@ -312,11 +312,11 @@
       },
       {
         "make": "LVV",
-        "registration_count": 581
+        "registration_count": 582
       },
       {
         "make": "LVVTA",
-        "registration_count": 623
+        "registration_count": 622
       },
       {
         "make": "MATRA",
@@ -439,93 +439,93 @@
   "files": {
     "monthly_summary": {
       "path": "monthly_summary.json",
-      "records": 714,
-      "bytes": 67633,
-      "sha256": "b26794d6a926ec409b8fc3bc55bce4c720938c2819008cc056573388413f508c"
+      "records": 717,
+      "bytes": 67917,
+      "sha256": "3667426a2102e86fb4f7e9e577e377a85f9a7a41db42bf7ad75a0597a69ba555"
     },
     "monthly_powertrain": {
       "path": "monthly_powertrain.json",
-      "records": 2398,
-      "bytes": 294103,
-      "sha256": "7cd5d52518eca99314c60c2f33f252be3bed619cac37f0f1e5670da63cc1f17c"
+      "records": 2410,
+      "bytes": 295580,
+      "sha256": "bc7acbfa88264e278404c8a993b92233ca57829e2103d0cb69e41484c0388af8"
     },
     "monthly_make": {
       "path": "monthly_make.json",
-      "records": 23105,
-      "bytes": 3730121,
-      "sha256": "60ae38d1c3b0cce153769cb2db7b863101c9a23d8e78bb22127b51a0d58b3cd3"
+      "records": 23207,
+      "bytes": 3746452,
+      "sha256": "ae8083d6950e18025938cef5ab1cd4b2f313cca06b42bd518aca58cddac447b3"
     },
     "monthly_model": {
       "path": "monthly_model.json",
-      "records": 23430,
-      "bytes": 3126646,
-      "sha256": "20cdf4b2009c434b8ddd9f14c92ffcbb57405c92ce8581f00d22f6ccd4c2c628"
+      "records": 23534,
+      "bytes": 3140571,
+      "sha256": "e9348026a69534e7c027bb6d8034d4a848a66a263b0757199a84f2478c19a0d6"
     },
     "monthly_make_powertrain": {
       "path": "monthly_make_powertrain.json",
-      "records": 12555,
-      "bytes": 1956247,
-      "sha256": "ee37a5580ac27831aa126f6093ea6fca41c45958c1c1c6e17009ad5abbe8960e"
+      "records": 12653,
+      "bytes": 1971227,
+      "sha256": "86a056fd0b92236ad910463b131582a4ece37e03ff74a20fbf04f11801e51da4"
     },
     "monthly_model_powertrain": {
       "path": "monthly_model_powertrain.json",
-      "records": 15206,
-      "bytes": 1941725,
-      "sha256": "2bef49871518b40d38699a7fe1609b24b73ca0cc44a5c23469ade0231b8b4830"
+      "records": 15306,
+      "bytes": 1954326,
+      "sha256": "cfded027e96aeb59810e931c5ea06336883a7bebfcf578e595df64e38cc69aa4"
     },
     "scope_make": {
       "path": "scope_make.json",
-      "records": 580,
-      "bytes": 67652,
-      "sha256": "0706bb39d18278c55300462e88d6e87d145ee6ef667ef88b1424a65b464aca0a"
+      "records": 582,
+      "bytes": 67902,
+      "sha256": "4a77f51d800e34d57851766d7618826e39fb3cd288caf1add00c05de5d65b83e"
     },
     "scope_model": {
       "path": "scope_model.json",
-      "records": 8892,
-      "bytes": 779118,
-      "sha256": "05612dce1c66941ef130753b1671f84a6b9cd348fe64dd5f076489311dc49d76"
+      "records": 8906,
+      "bytes": 780392,
+      "sha256": "a91bb04d6aecc8df28bd508aeeb68ad670516780841a752c902f18b10bf16913"
     },
     "scope_make_powertrain": {
       "path": "scope_make_powertrain.json",
       "records": 109,
-      "bytes": 13131,
-      "sha256": "22be7f24bf0990e5cce45683f580cacadabe35887870aae91ea92a1aa8a51a40"
+      "bytes": 13137,
+      "sha256": "46c2cb9dd4253016a1981aa894be178e9c7a17f6ff7a8fa4d2eb3522b32d0c4d"
     },
     "scope_model_powertrain": {
       "path": "scope_model_powertrain.json",
       "records": 114,
-      "bytes": 10578,
-      "sha256": "7d22e851be6eaec93682cebae0483ccf958a6b527c245ed78b703127035baf91"
+      "bytes": 10585,
+      "sha256": "f82f584c8a53bcd414ae0028054dd0fea39c19612ae4ee724f18584fb5b02fdf"
     },
     "scope_vehicle_age": {
       "path": "scope_vehicle_age.json",
       "records": 127,
-      "bytes": 6625,
-      "sha256": "8477a062fed3a18334f42ed9122120ffb288ea04d709435054ceb5d94eb5d78b"
+      "bytes": 6627,
+      "sha256": "63790768f658d61ce3ce2823201f1c8de0c657465681dbc251bb27deb958c622"
     },
     "monthly_brand_country": {
       "path": "monthly_brand_country.json",
-      "records": 7542,
-      "bytes": 906218,
-      "sha256": "724c1ea89eb2fc549d69f81f1f40115e5afdb87161113da0d56680676e537b5a"
+      "records": 7577,
+      "bytes": 910432,
+      "sha256": "455ed4c757edc90c5bbab332564de2c0e9f5d6e0c1c95594442e5ec645e7c2fc"
     },
     "monthly_previous_country": {
       "path": "monthly_previous_country.json",
-      "records": 2646,
-      "bytes": 232347,
-      "sha256": "4a976e743341b3ecdb542001dd3ff8cbdf169462fc462a5a1723eef0385c8b3b"
+      "records": 2652,
+      "bytes": 232886,
+      "sha256": "c49dd351e238098ba883ce0cdb3b5ec5926ed169eb5b4b08496c1f61ab6e1469"
     },
     "monthly_vehicle_year": {
       "path": "monthly_vehicle_year.json",
-      "records": 16671,
-      "bytes": 2270129,
-      "sha256": "65b3db050ab1e89175c55b22003a43f28c5258101ff9e9301dce108dc451e031"
+      "records": 16730,
+      "bytes": 2278151,
+      "sha256": "b588eab27e87b42c9a40ef7554458d47a3735506ef5e5a9f584fcf1f09f13d2e"
     },
     "monthly_import_age": {
       "path": "monthly_import_age.json",
-      "records": 2448,
-      "bytes": 208141,
-      "sha256": "86bba19bb21d74b8889a89fa4f1b0dc3df4fefca53888ab2b8c9cb3e695bd76d"
+      "records": 2466,
+      "bytes": 209669,
+      "sha256": "60b1af1acad871a89ee58342f4d733a7aa0e747f56b87b23e11d4e30506572f2"
     }
   }
 }
